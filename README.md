@@ -52,7 +52,7 @@
 
 ### Background
 
-- **2026–Present · Terrapin Moon Studio** — Full-time frontier agentic systems architecture: 11 ADRs, 9 sovereign operational pipelines, stateful edge AI PWAs, and a 16-domain Cloudflare Workers edge fleet (`$0/mo` static edge hosting).
+- **Dec 2025–Present · Terrapin Moon Studio** — Full-time frontier agentic systems architecture: 11 ADRs, 9 sovereign operational pipelines, stateful edge AI PWAs, and a 16-domain Cloudflare Workers edge fleet (`$0/mo` static edge hosting).
 - **2001–2015 · Enterprise Modernization & Founder** — 12 years as Senior Web Developer leading legacy CLI-to-web modernization at **CfMC Research Software** (`2001–2013`); Co-Founder & CEO of **DnS Software Inc.** (`2001–2011`, multi-thousand-site CMS engines & national automotive aggregator/POS APIs); Software Engineer & Business Analyst at **Surge** (`2013–2015`); contract engineer at **Art & Logic** (`2000–2001`).
 - **1993–1999 · The Gallup Organization** — CATI survey systems programmer (`1993–1996`, CfMC C-derivative language) → Research Analyst (`1996–1999`, Irvine, CA; **>$1.2M annual billings**, Fortune 500 executive board presentations for Microsoft, Intel, Visa, AT&T, GM, Kaiser, Burger King, US West, and Isuzu).
 
